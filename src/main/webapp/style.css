@@ -1,0 +1,36 @@
+/* Style simple, comme le cadre de l'énoncé */
+body {
+    font-family: "Times New Roman", serif;
+    font-size: 18px;
+}
+
+.cadre {
+    width: 600px;
+    margin: 40px auto;
+    padding: 20px 30px;
+    border: 1px solid black;
+}
+
+h1 {
+    text-align: center;
+    font-size: 24px;
+}
+
+input {
+    width: 200px;
+    padding: 5px;
+    font-size: 16px;
+}
+
+button, .bouton {
+    display: block;
+    margin: 20px auto 0;
+    padding: 6px 20px;
+    width: fit-content;
+    font-size: 16px;
+    color: black;
+    background-color: #ccc;
+    border: 1px solid #555;
+    text-decoration: none;
+    cursor: pointer;
+}
